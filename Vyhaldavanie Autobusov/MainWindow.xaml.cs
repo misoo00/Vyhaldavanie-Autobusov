@@ -120,16 +120,6 @@ namespace Vyhaldavanie_Autobusov
 
                 VypisLbl.Content = vypis;
             }
-
-
-
-
-
-
-
-
-
-
         }
     }
 }
