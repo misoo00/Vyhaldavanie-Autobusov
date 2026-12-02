@@ -115,7 +115,7 @@ namespace Vyhaldavanie_Autobusov
 
                 foreach (Najdene n in NajdeneZastavky)
                 {
-                    vypis += $"Linka: {n.Linka}  Cas: {n.Čas} min\n";
+                    vypis += "Linka:" + n.Linka +  "Cas:" + n.Čas + "min\n";
                 }
 
                 VypisLbl.Content = vypis;
